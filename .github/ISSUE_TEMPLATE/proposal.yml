@@ -1,0 +1,23 @@
+name: Idea or proposal
+description: Suggest a feature or a change to the plan.
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe what a learner or contributor can't do today.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: The question this should answer
+      description: One falsifiable question (see AGENTS.md), for example "does X feel fair for Japanese vs. Tamil?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Link any related docs under `Documentation/Proposal/`.

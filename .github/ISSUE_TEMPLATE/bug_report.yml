@@ -1,0 +1,42 @@
+name: Bug report
+description: Something is broken in the code, tests, or CI.
+labels: ["bug"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: Which repository is this about?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Backend (FastAPI)
+        - Frontend (Vue)
+        - Tests
+        - CI / workflows
+        - Docs
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands you ran and what you did.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. actual
+      description: What you expected, what happened, and any error output.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python and Node versions, browser if relevant.
