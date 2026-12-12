@@ -48,7 +48,7 @@ Found something that looks like a vulnerability? Please report it privately; see
 Reflexive Language Learning App wouldn't be possible without these incredible contributors.
 
 <a href="https://github.com/Reflexive-Language-Learning-App/main-application/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Reflexive-Language-Learning-App/main-application" alt="Contributors" width="100" />
+  <img src="CONTRIBUTORS.svg" alt="Contributors" width="2000" />
 </a>
 
 ## License
